@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Spice — 昼は成長、夜は宴会</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+  <h1>🌶️ Daily Spice</h1>
+  <p class="tagline">昼は成長、夜は宴会。</p>
+</header>
+
+<nav class="tabs">
+  <button id="tab-learn" class="tab active" data-mode="learn">☀️ 今日の学び</button>
+  <button id="tab-party" class="tab" data-mode="party">🍻 宴会ネタ</button>
+</nav>
+
+<!-- ===== 学びモード ===== -->
+<main id="learn-view" class="view">
+  <div class="streak-bar">
+    <span id="streak-label">🔥 連続 0 日目</span>
+    <span id="today-label"></span>
+  </div>
+
+  <section class="card lesson-card">
+    <p class="lesson-quote" id="lesson-quote"></p>
+    <p class="lesson-by" id="lesson-by"></p>
+    <div class="lesson-point">
+      <h3>💡 ポイント</h3>
+      <p id="lesson-point"></p>
+    </div>
+    <div class="lesson-action">
+      <h3>🎯 今日のチャレンジ</h3>
+      <p id="lesson-action"></p>
+      <button id="done-btn" class="btn primary">✅ やった！</button>
+      <p id="done-msg" class="done-msg hidden">お見事！明日もまた新しい学びが届きます 🎉</p>
+    </div>
+  </section>
+
+  <button id="another-lesson" class="btn ghost">🎲 別の学びも見る</button>
+</main>
+
+<!-- ===== 宴会モード ===== -->
+<main id="party-view" class="view hidden">
+  <div class="party-menu">
+    <button class="party-btn" data-game="talk">🎤 トークテーマ<span>ガチャ</span></button>
+    <button class="party-btn" data-game="choice">⚖️ 究極の<span>二択</span></button>
+    <button class="party-btn" data-game="yamanote">🚃 山手線ゲーム<span>お題</span></button>
+    <button class="party-btn" data-game="trivia">🍺 酒の場の<span>うんちく</span></button>
+  </div>
+
+  <section id="party-card" class="card party-card hidden">
+    <p class="party-kind" id="party-kind"></p>
+    <div class="party-content" id="party-content"></div>
+    <button id="party-again" class="btn primary">🎲 もう一回</button>
+  </section>
+</main>
+
+<footer class="app-footer">Daily Spice — 毎日にひとつまみの刺激を</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
